@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Alipta Ghosh
+# Hi 👋, I'm Alipta Ghosh
 
 💻 **Computer Science Student | Full Stack Web Developer**  
 🚀 Passionate about building modern, scalable, and user-friendly web applications.
