@@ -1,130 +1,101 @@
-# 👋 Hi, I'm Alipta Ghosh
+<div align="center">
 
-### 💻 Computer Science Engineering Student | Full Stack Web Developer | 🚀 Founder of BentoBabu
+# Hi 👋, I'm Alipta Ghosh
 
-Building modern web applications, solving real-world problems, and turning ideas into impactful products.
+### Computer Science Student • Full Stack Web Developer • Founder of BentoBabu
 
-\
+Passionate about engineering clean web applications, scalable backends, and real-world digital products.
 
+[![Website](https://img.shields.io/badge/Website-121013?style=for-the-badge&logo=firefox&logoColor=white)](https://aliptaghosh.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alipta-ghosh001/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alipto_ghosh/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliptaghosh7@gmail.com)
 
----
+![Profile Views](https://komarev.com/ghpvc/?username=Alipta001&style=for-the-badge&color=blueviolet)
 
-## 🚀 About Me
-
-- 🎓 Computer Science Engineering Student (B.Tech, 2028)
-- 💻 Full Stack Web Developer passionate about building scalable applications.
-- 🚀 **Founder of [BentoBabu](https://www.bentobabu.com)** – Building a healthy homemade food brand focused on better food and better living.
-- 🌱 Currently exploring Advanced Backend Development and System Design.
-- 🛠️ Building real-world products using the MERN stack and modern web technologies.
-- ☁️ Interested in APIs, Cloud Computing, Software Architecture, and Open Source.
-- 🎯 Aspiring Software Engineer who loves turning ideas into real-world solutions.
+</div>
 
 ---
 
-## 🏢 Entrepreneurship
+## 💫 About Me
 
-### 🌿 Founder of [BentoBabu](https://www.bentobabu.com)
-
-**Good Food. Better Living.**
-
-Building a healthy food startup focused on delivering nutritious, delicious, and thoughtfully prepared food.
-
-- Developing and managing a real-world food business.
-- Building the complete digital ecosystem, including customer website, admin dashboard, backend APIs, and delivery management.
-- Working on product development, branding, technology, and business operations.
-
-🌐 Website: [https://www.bentobabu.com](https://www.bentobabu.com)
+- 🎓 **Computer Science Engineering Student** building strong foundations in software architecture and problem solving
+- 🍱 **Founder of BentoBabu** — turning a healthy food & meal-combo idea into a live brand and direct-to-customer digital storefront
+- 🌱 **Currently Exploring:** Advanced Backend Development, System Design, and Cloud fundamentals
+- ⚡ **What I Enjoy:** Clean UI engineering, intuitive UX flows, reliable APIs, and scalable server logic
+- 🎯 **Goal:** Grow as a Software Engineer and build products that solve everyday problems reliably
 
 ---
 
-## 🌐 Connect With Me
+## 🚀 Featured Highlight
 
-\<p align="left"> \<a href="[https://aliptaghosh.vercel.app/](https://aliptaghosh.vercel.app/)" target="\_blank">\<img src="[https://img.shields.io/badge/Portfolio-121013?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-121013?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a> \<a href="[https://www.linkedin.com/in/alipta-ghosh001/](https://www.linkedin.com/in/alipta-ghosh001/)" target="\_blank">\<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a> \<a href="[https://www.instagram.com/alipto_ghosh/](https://www.instagram.com/alipto_ghosh/)" target="\_blank">\<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />\</a> \<a href="mailto\:aliptaghosh7\@gmail.com">\<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a> \<a href="[https://www.bentobabu.com](https://www.bentobabu.com)" target="\_blank">\<img src="[https://img.shields.io/badge/BentoBabu-2B432B?style=for-the-badge&logo=leaflet&logoColor=white](https://img.shields.io/badge/BentoBabu-2B432B?style=for-the-badge\&logo=leaflet\&logoColor=white)" />\</a> \</p>
+| Venture / Focus | What It's About | Key Stack & Craft |
+| :--- | :--- | :--- |
+| **BentoBabu** | Healthy meal combos, fruit boxes, and wholesome food offerings backed by a direct web ordering experience | Full Stack Web, UI/UX, Product & Brand Execution |
+| **Full Stack & Web Apps** | End-to-end web applications focused on responsive interfaces, structured state, and clean APIs | React, Next.js, TypeScript, Node.js, Express, MongoDB, MySQL |
 
 ---
 
 ## 💻 Tech Stack
 
-### Programming Languages
+**Languages & Core Web**  
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
+**Frontend & State Management**  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white)
+![Context API](https://img.shields.io/badge/Context_API-000000?style=for-the-badge&logo=react)
 
+**Backend & Databases**  
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-
-\
-
-
-### Frontend Development
-
-
-
-
-
-
-
-\
-
-
-### Backend Development
-
-
-\
-
-
-### Databases
-
-\
-
-
-### Tools & Design
-
-
-
-
-\
-
+**Design & Styling**  
+![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity & Stats
 
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api?username=Alipta001&theme=tokyonight&show_icons=true&hide_border=true](https://github-readme-stats.vercel.app/api?username=Alipta001\&theme=tokyonight\&show_icons=true\&hide_border=true)" height="180" />
-\<img src="[https://streak-stats.demolab.com?user=Alipta001&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Alipta001\&theme=tokyonight\&hide_border=true)" height="180" />
-\</p>
+<div align="center">
 
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Alipta001&theme=tokyonight&hide_border=true&layout=compact](https://github-readme-stats.vercel.app/api/top-langs/?username=Alipta001\&theme=tokyonight\&hide_border=true\&layout=compact)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alipta001&theme=tokyonight&show_icons=true&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Alipta001&theme=tokyonight&hide_border=true&layout=compact)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Alipta001&theme=tokyonight&hide_border=true)
+
+![Alipta's GitHub Activity Graph](https://raw.githubusercontent.com/Alipta001/Alipta001/output/activity-graph.svg)
+
+</div>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-\<img src="./profile/trophy.svg" alt="Alipta's GitHub Trophies" />
-\</p>
+<div align="center">
+
+![Alipta's GitHub Trophies](./profile/trophy.svg)
+
+</div>
 
 ---
 
-## 📈 Contribution Activity
+<div align="center">
 
-\<p align="center">
-\<img src="[https://raw.githubusercontent.com/Alipta001/Alipta001/output/activity-graph.svg](https://raw.githubusercontent.com/Alipta001/Alipta001/output/activity-graph.svg)" alt="GitHub Activity Graph" />
-\</p>
+### ⭐ Thanks for stopping by — feel free to connect or explore my work!
 
----
-
-## 👀 Profile Visitors
-
-\<p align="center">
-\<img src="[https://komarev.com/ghpvc/?username=Alipta001&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=Alipta001\&style=for-the-badge\&color=blueviolet)" alt="Profile Views" />
-\</p>
-
----
-
-\<p align="center">
-\### 💡 "Building ideas into products, one line of code at a time."
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-
-\</p>
+</div>
