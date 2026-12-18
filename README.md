@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Alipta Ghosh
+# Hi 👋, I'm ALIPTA GHOSH
 
 ### Computer Science Student • Full Stack Web Developer • Founder of BentoBabu
 
