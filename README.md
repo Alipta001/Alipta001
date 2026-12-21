@@ -21,7 +21,7 @@ Passionate about engineering clean web applications, scalable backends, and real
 ## 💫 About Me
 
 - 🎓 **Computer Science Engineering Student** building strong foundations in software architecture and problem solving
-- 🍱 **Founder of BentoBabu** — healthy meal combos, fruit boxes, and direct ordering at **[bentobabuofficial.com](https://bentobabu.com/)**
+- 🍱 **Founder of BentoBabu** — healthy meal combos, fruit boxes, and direct ordering at **[bentobabu.com](https://bentobabu.com/)**
 - 🌱 **Currently Exploring:** Advanced Backend Development, System Design, and Cloud fundamentals
 - ⚡ **What I Enjoy:** Clean UI engineering, intuitive UX flows, reliable APIs, and scalable server logic
 - 🎯 **Goal:** Grow as a Software Engineer and build products that solve everyday problems reliably
@@ -32,7 +32,7 @@ Passionate about engineering clean web applications, scalable backends, and real
 
 | Venture / Focus | What It's About | Visit / Stack |
 | :--- | :--- | :--- |
-| **[BentoBabu](https://bentobabuofficial.com/)** | Healthy meal combos, fruit boxes, and wholesome food offerings backed by a direct web ordering experience | **[Visit bentobabuofficial.com →](https://bentobabuo.com/)** · Full Stack Web, UI/UX & Ops |
+| **[BentoBabu](https://bentobabu.com/)** | Healthy meal combos, fruit boxes, and wholesome food offerings backed by a direct web ordering experience | **[Visit bentobabu.com →](https://bentobabuo.com/)** · Full Stack Web, UI/UX & Ops |
 | **Full Stack & Web Apps** | End-to-end web applications focused on responsive interfaces, structured state, and clean APIs | React, Next.js, TypeScript, Node.js, Express, MongoDB, MySQL |
 
 ---
