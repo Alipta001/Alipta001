@@ -6,7 +6,8 @@
 
 Passionate about engineering clean web applications, scalable backends, and real-world digital products.
 
-[![Website](https://img.shields.io/badge/Website-121013?style=for-the-badge&logo=firefox&logoColor=white)](https://aliptaghosh.vercel.app/)
+[![BentoBabu](https://img.shields.io/badge/🍱_BentoBabu-1B4332?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bentobabuofficial.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-121013?style=for-the-badge&logo=firefox&logoColor=white)](https://aliptaghosh.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alipta-ghosh001/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alipto_ghosh/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliptaghosh7@gmail.com)
@@ -20,7 +21,7 @@ Passionate about engineering clean web applications, scalable backends, and real
 ## 💫 About Me
 
 - 🎓 **Computer Science Engineering Student** building strong foundations in software architecture and problem solving
-- 🍱 **Founder of BentoBabu** — turning a healthy food & meal-combo idea into a live brand and direct-to-customer digital storefront
+- 🍱 **Founder of BentoBabu** — healthy meal combos, fruit boxes, and direct ordering at **[bentobabuofficial.com](https://bentobabuofficial.com/)**
 - 🌱 **Currently Exploring:** Advanced Backend Development, System Design, and Cloud fundamentals
 - ⚡ **What I Enjoy:** Clean UI engineering, intuitive UX flows, reliable APIs, and scalable server logic
 - 🎯 **Goal:** Grow as a Software Engineer and build products that solve everyday problems reliably
@@ -29,9 +30,9 @@ Passionate about engineering clean web applications, scalable backends, and real
 
 ## 🚀 Featured Highlight
 
-| Venture / Focus | What It's About | Key Stack & Craft |
+| Venture / Focus | What It's About | Visit / Stack |
 | :--- | :--- | :--- |
-| **BentoBabu** | Healthy meal combos, fruit boxes, and wholesome food offerings backed by a direct web ordering experience | Full Stack Web, UI/UX, Product & Brand Execution |
+| **[BentoBabu](https://bentobabuofficial.com/)** | Healthy meal combos, fruit boxes, and wholesome food offerings backed by a direct web ordering experience | **[Visit bentobabuofficial.com →](https://bentobabuofficial.com/)** · Full Stack Web, UI/UX & Ops |
 | **Full Stack & Web Apps** | End-to-end web applications focused on responsive interfaces, structured state, and clean APIs | React, Next.js, TypeScript, Node.js, Express, MongoDB, MySQL |
 
 ---
@@ -96,6 +97,6 @@ Passionate about engineering clean web applications, scalable backends, and real
 
 <div align="center">
 
-### ⭐ Thanks for stopping by — feel free to connect or explore my work!
+### ⭐ Thanks for stopping by — check out [BentoBabu](https://bentobabuofficial.com/) or connect with me!
 
 </div>
